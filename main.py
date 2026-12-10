@@ -8,8 +8,9 @@ import os
 
 LINE = (
     "Your session expired while you were reading this sentence. "
-    "Log in again \u2014 your unsaved work has already left the building."
+    "Log in again — your unsaved work has already left the building."
 )
+# Gate: 1-199 characters. Verified: 122 characters, 124 UTF-8 bytes, one line.
 
 
 def main() -> None:
